@@ -15,6 +15,8 @@ I build robots that plan and move safely, and the software that keeps real syste
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**preds**](https://github.com/Paulnico03/preds) | App in daily use by a sports club: training calendar, attendance, coach timesheets and pay, push notifications via Cloud Functions, role-based security rules tested on the emulator | Dart · Flutter · Firebase |
+| [**cp-ped**](https://github.com/Paulnico03/cp-ped) | Clinical app for pediatric palliative care: validated pain and eligibility scales, privacy by design (no patient data leaves the device) | Dart · Flutter · Firebase |
 | [**rt2-custom-nav-bot**](https://github.com/Paulnico03/rt2-custom-nav-bot) | ROS 2 navigation stack: action server + client as composable components, 3-phase state machine (aim → drive → align), TF2 localization | C++ · ROS 2 |
 | [**RT2_warehouse_research**](https://github.com/Paulnico03/RT2_warehouse_research) | Research project: how robot carrying capacity affects deadline-constrained warehouse planning, modeled in PDDL+ and solved with ENHSP | PDDL+ · ENHSP |
 | [**AI2_project**](https://github.com/Paulnico03/AI2_project) | Warehouse pick-and-deliver robot: classical PDDL model plus a PDDL+ extension with continuous time and delivery deadlines | PDDL · PDDL+ |
@@ -24,7 +26,6 @@ I build robots that plan and move safely, and the software that keeps real syste
 <!-- Da aggiungere quando saranno pubblici:
 | **live-clipper** | Automated pipeline that records live streams, finds the best moments (audio peaks + speech + LLM), and renders captioned vertical clips; scheduler, cloud sync, ~20 test suites | Python · FFmpeg · Whisper · LLM |
 | **dsPIC controller** | Bare-metal firmware: IMU reading, motor control, UART protocol with circular buffers | C · dsPIC |
-| **Flutter app** | Mobile app with Firebase auth and storage | Dart · Flutter · Firebase |
 -->
 
 ---
