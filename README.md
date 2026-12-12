@@ -1,13 +1,13 @@
-# Hi, I'm Paolo 👋
+# Hi, I'm Paolo 
 
 **MSc Robotics Engineering student at the University of Genoa** (final year) · BSc in Computer Engineering
 
 I build robots that plan and move safely, and the software that keeps real systems running on their own.
 
-- 🤖 **Robotics:** ROS 2 (C++ and Python), navigation and safety controllers, Gazebo, TF2
-- 🧠 **AI planning:** PDDL / PDDL+ with numeric planners (ENHSP)
-- 🔌 **Embedded:** dsPIC microcontrollers in C (timers, UART, ADC, IMU, motor control)
-- 🛠️ **Software & automation:** Python pipelines (FFmpeg, Whisper, LLM APIs), Flutter apps, REST/OAuth integrations, automated tests
+-  **Robotics:** ROS 2 (C++ and Python), navigation and safety controllers, Gazebo, TF2
+-  **AI planning:** PDDL / PDDL+ with numeric planners (ENHSP)
+-  **Embedded:** dsPIC microcontrollers in C (timers, UART, ADC, IMU, motor control)
+-  **Software & automation:** Python pipelines (FFmpeg, Whisper, LLM APIs), Flutter apps, REST/OAuth integrations, automated tests
 
 ---
 
